@@ -36,11 +36,11 @@ flowchart LR
 
 | System | Track | Stack | Highlights |
 | --- | --- | --- | --- |
-| [**`rikkei-lms-autopilot`**](https://github.com/tuankhn/rikkei-lms-autopilot) | **AI Engineering · Agents** | `JavaScript` `Shadow DOM` `Gemini` `Groq` | Autonomous LMS agent (`v5.3.2`) with isolated Shadow DOM control panel, multi-key pool + 5s hedged failover, 2-Pass Trace/Audit verification, and React Fiber timeline orchestration. |
 | [**`ss23-fastapi-auth`**](https://github.com/tuankhn/ss23-fastapi-auth) | **Data Engineering · Backend** | `Python` `FastAPI` `MySQL` | Backend authentication & relational persistence service pairing typed API routing with MySQL data modeling. |
 | [**`homework-repo-tool`**](https://github.com/tuankhn/homework-repo-tool) ★ | **Tooling · Automation** | `Python` `Git` `CLI` | Developer workflow CLI automating repository scaffolding and structured assignment submissions. |
 | [**`so-ban-hang-me`**](https://github.com/tuankhn/so-ban-hang-me) | **Product · Data Apps** | `TypeScript` `Mobile Web` `PDF` | Mobile-first ledger & agricultural inventory POS generating printable PDF receipts on iOS. |
 | [**`reading-hub-library`**](https://github.com/tuankhn/reading-hub-library) | **Full-Stack · Knowledge** | `JavaScript` `Web` | Interactive digital reading hub for structured document curation and lookup. |
+| [**`ga-ran-masterclass`**](https://github.com/tuankhn/ga-ran-masterclass) | **Data Modeling · Web UI** | `HTML` `Interactive Calc` | Interactive ratio calculator & weighted formulation handbook built for precision kitchen scaling. |
 | [**`ctdl_gt` Series (`135+` Python Repos)**](https://github.com/tuankhn?tab=repositories&language=python) | **DSAI · Algorithms** | `Python` `DSA` `SQL` | Extensive problem-solving library across stacks, queues, trees, recursion, and database systems (`KS25-CNTT6`). |
 
 ---

@@ -89,7 +89,7 @@
     <text x="14" y="56" fill="#DF8263" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">ACTIVE SHIP LOG</text>
 
     <rect x="148" y="0" width="136" height="66" rx="10" fill="#141923" stroke="#2A3346"/>
-    <text x="162" y="25" fill="#F3F4F6" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="22" font-weight="700">135+</text>
+    <text x="162" y="25" fill="#F3F4F6" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="22" font-weight="700">136+</text>
     <text x="162" y="42" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="600">PYTHON MODULES</text>
     <text x="162" y="56" fill="#63A4FF" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">DSA · API · DATA</text>
 
