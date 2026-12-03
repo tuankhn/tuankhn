@@ -1,174 +1,166 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="348" viewBox="0 0 920 348" fill="none" role="img" aria-label="Nguyen Tuan Khang - Data Engineer, AI Engineer, DSAI">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="388" viewBox="0 0 920 388" fill="none" role="img" aria-label="Nguyen Tuan Khang — Data Engineering &amp; AI Engineering">
   <style>
-    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
-    .dash-flow { stroke-dasharray: 5 5; animation: dashMove 18s linear infinite; }
-    @keyframes pulseDot {
+    .pulse { animation: softPulse 2.8s ease-in-out infinite; }
+    .flow { stroke-dasharray: 4 6; animation: streamDash 16s linear infinite; }
+    @keyframes softPulse {
       0%, 100% { opacity: 1; }
       50% { opacity: 0.35; }
     }
-    @keyframes dashMove {
-      to { stroke-dashoffset: -120; }
+    @keyframes streamDash {
+      to { stroke-dashoffset: -160; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .pulse, .dash-flow { animation: none; }
+      .pulse, .flow { animation: none; }
     }
   </style>
   <defs>
-    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" stroke="#1F2636" stroke-width="0.8"/>
+    <pattern id="bgGrid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" stroke="#182030" stroke-width="0.75"/>
     </pattern>
-    <linearGradient id="accentGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#DF8263"/>
-      <stop offset="50%" stop-color="#63A4FF"/>
-      <stop offset="100%" stop-color="#56D39A"/>
+    <linearGradient id="headlineGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5855E"/>
+      <stop offset="55%" stop-color="#F2B66D"/>
+      <stop offset="100%" stop-color="#58B9F7"/>
     </linearGradient>
-    <linearGradient id="curveFill-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#56D39A" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#56D39A" stop-opacity="0.0"/>
+    <linearGradient id="ruleGrad-dark" gradientUnits="userSpaceOnUse" x1="46" y1="202" x2="466" y2="202">
+      <stop offset="0%" stop-color="#E5855E" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#32405A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#222B3C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="coreGlow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5855E" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#58B9F7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streamCopper-dark" gradientUnits="userSpaceOnUse" x1="488" y1="194" x2="716" y2="194">
+      <stop offset="0%" stop-color="#E5855E" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#E5855E" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#F2B66D" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="streamCyan-dark" gradientUnits="userSpaceOnUse" x1="472" y1="194" x2="716" y2="194">
+      <stop offset="0%" stop-color="#58B9F7" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#58B9F7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#67E2B8" stop-opacity="0.95"/>
     </linearGradient>
   </defs>
 
-  <!-- Outer Frame -->
-  <rect x="1" y="1" width="918" height="346" rx="16" fill="#0D1017" stroke="#2A3346" stroke-width="1.5"/>
-  <rect x="1" y="1" width="918" height="346" rx="16" fill="url(#grid-dark)" opacity="0.65"/>
+  <!-- Canvas & Architectural Grid -->
+  <rect x="1" y="1" width="918" height="386" rx="18" fill="#0B0E14" stroke="#222B3C" stroke-width="1.4"/>
+  <rect x="1" y="1" width="918" height="386" rx="18" fill="url(#bgGrid-dark)" opacity="0.65"/>
 
-  <!-- Top Spectrum Accent Hairline -->
-  <rect x="28" y="1" width="864" height="2.5" rx="1.25" fill="url(#accentGrad-dark)"/>
+  <!-- Subtle Corner Crosshairs -->
+  <path d="M 20 14 V 24 M 15 19 H 25" stroke="#32405A" stroke-width="1.1"/>
+  <path d="M 900 14 V 24 M 895 19 H 905" stroke="#32405A" stroke-width="1.1"/>
+  <path d="M 20 364 V 374 M 15 369 H 25" stroke="#32405A" stroke-width="1.1"/>
+  <path d="M 900 364 V 374 M 895 369 H 905" stroke="#32405A" stroke-width="1.1"/>
 
-  <!-- Corner Calibration Marks -->
-  <path d="M 16 12 V 20 M 12 16 H 20" stroke="#3B4761" stroke-width="1.2"/>
-  <path d="M 904 12 V 20 M 900 16 H 908" stroke="#3B4761" stroke-width="1.2"/>
-  <path d="M 16 328 V 336 M 12 332 H 20" stroke="#3B4761" stroke-width="1.2"/>
-  <path d="M 904 328 V 336 M 900 332 H 908" stroke="#3B4761" stroke-width="1.2"/>
+  <!-- Right Generative Orbital Data-to-AI Engine -->
+  <g>
+    <circle cx="716" cy="194" r="172" fill="url(#coreGlow-dark)"/>
 
-  <!-- Top Telemetry Header -->
-  <circle cx="42" cy="36" r="4.5" fill="#56D39A" class="pulse"/>
-  <text x="55" y="40" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="600" letter-spacing="0.8">SYSTEMS ONLINE · HO CHI MINH CITY (UTC+7) · KS25-CNTT6</text>
+    <!-- Incoming & Outgoing Data Filaments -->
+    <path d="M 488 106 C 566 106, 610 162, 716 194" stroke="url(#streamCopper-dark)" stroke-width="1.5" fill="none"/>
+    <path d="M 472 194 C 556 194, 618 194, 716 194" stroke="url(#streamCyan-dark)" stroke-width="1.5" class="flow" fill="none"/>
+    <path d="M 488 282 C 566 282, 610 226, 716 194" stroke="url(#streamCopper-dark)" stroke-width="1.5" fill="none"/>
 
-  <rect x="708" y="24" width="184" height="23" rx="11.5" fill="#153226" stroke="#56D39A" stroke-opacity="0.45"/>
-  <text x="800" y="39" text-anchor="middle" fill="#56D39A" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="700" letter-spacing="0.5">OPEN TO DE / AI / DSAI</text>
+    <!-- Animated Stream Pulses -->
+    <circle r="3" fill="#F2B66D" opacity="0">
+      <animateMotion dur="3.0s" begin="-0.4s" repeatCount="indefinite" path="M 488 106 C 566 106, 610 162, 716 194"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.0s" begin="-0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" fill="#58B9F7" opacity="0">
+      <animateMotion dur="2.6s" begin="-1.2s" repeatCount="indefinite" path="M 472 194 C 556 194, 618 194, 716 194"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2.6s" begin="-1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" fill="#E5855E" opacity="0">
+      <animateMotion dur="3.2s" begin="-2.1s" repeatCount="indefinite" path="M 488 282 C 566 282, 610 226, 716 194"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="3.2s" begin="-2.1s" repeatCount="indefinite"/>
+    </circle>
 
-  <!-- Left Identity Column -->
-  <g transform="translate(38, 66)">
-    <!-- Geometric Monogram Emblem -->
-    <rect x="0" y="2" width="40" height="40" rx="10" fill="#141923" stroke="#3B4761" stroke-width="1.2"/>
-    <circle cx="13" cy="14" r="3" fill="#DF8263"/>
-    <circle cx="27" cy="14" r="3" fill="#63A4FF"/>
-    <circle cx="20" cy="29" r="3" fill="#56D39A"/>
-    <path d="M 13 14 L 27 14 L 20 29 Z" stroke="#6E788C" stroke-width="1.2" fill="none"/>
+    <!-- Outer Calibrated Ring (Slow CW Rotation) -->
+    <g>
+      <circle cx="716" cy="194" r="138" stroke="#222B3C" stroke-width="1"/>
+      <line x1="847.0" y1="194.0" x2="854.0" y2="194.0" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="845.9" y1="228.8" x2="849.3" y2="229.7" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="832.5" y1="261.2" x2="835.5" y2="263.0" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="808.6" y1="286.6" x2="813.6" y2="291.6" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="783.2" y1="310.5" x2="785.0" y2="313.5" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="750.8" y1="323.9" x2="751.7" y2="327.3" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="716.0" y1="325.0" x2="716.0" y2="332.0" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="681.2" y1="323.9" x2="680.3" y2="327.3" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="648.8" y1="310.5" x2="647.0" y2="313.5" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="623.4" y1="286.6" x2="618.4" y2="291.6" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="599.5" y1="261.2" x2="596.5" y2="263.0" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="586.1" y1="228.8" x2="582.7" y2="229.7" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="585.0" y1="194.0" x2="578.0" y2="194.0" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="586.1" y1="159.2" x2="582.7" y2="158.3" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="599.5" y1="126.7" x2="596.5" y2="125.0" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="623.4" y1="101.4" x2="618.4" y2="96.4" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="648.8" y1="77.5" x2="647.0" y2="74.5" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="681.2" y1="64.1" x2="680.3" y2="60.7" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="716.0" y1="63.0" x2="716.0" y2="56.0" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="750.8" y1="64.1" x2="751.7" y2="60.7" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="783.2" y1="77.5" x2="785.0" y2="74.5" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="808.6" y1="101.4" x2="813.6" y2="96.4" stroke="#32405A" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="832.5" y1="126.7" x2="835.5" y2="125.0" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <line x1="845.9" y1="159.2" x2="849.3" y2="158.3" stroke="#32405A" stroke-opacity="0.28" stroke-width="1.1"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 716 194" to="360 716 194" dur="72s" repeatCount="indefinite"/>
+    </g>
 
-    <text x="54" y="26" fill="#F3F4F6" font-family='Georgia, "Times New Roman", serif' font-size="30" font-weight="700">Nguyen Tuan Khang</text>
-    <text x="55" y="45" fill="#DF8263" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="12.5" font-weight="600">@tuankhn  ·  Data Engineer  ·  AI Engineer  ·  DSAI</text>
+    <!-- Middle Telemetry Orbit (Slow CCW Rotation) -->
+    <g>
+      <circle cx="716" cy="194" r="100" stroke="#32405A" stroke-width="1.1" stroke-dasharray="6 6"/>
+      <circle cx="716" cy="94" r="4.5" fill="#E5855E"/>
+      <circle cx="802.6" cy="244.0" r="4.5" fill="#58B9F7"/>
+      <circle cx="629.4" cy="244.0" r="4.5" fill="#67E2B8"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 716 194" to="0 716 194" dur="44s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Inner Harmonic Ring -->
+    <circle cx="716" cy="194" r="60" fill="#111620" fill-opacity="0.72" stroke="#32405A" stroke-width="1.2"/>
+    <polygon points="716,160 745.4,211 686.6,211" stroke="#58B9F7" stroke-opacity="0.55" stroke-width="1.2" fill="none"/>
+    <polygon points="716,228 745.4,177 686.6,177" stroke="#E5855E" stroke-opacity="0.65" stroke-width="1.2" fill="none"/>
+
+    <!-- Core Singularity -->
+    <circle cx="716" cy="194" r="14" fill="#161D2A" stroke="#F2B66D" stroke-width="1.5"/>
+    <circle cx="716" cy="194" r="4.5" fill="#F2B66D" class="pulse"/>
+
+    <!-- Subtle Floating Node Callouts -->
+    <rect x="556" y="64" width="84" height="20" rx="4" fill="#111620" stroke="#222B3C"/>
+    <text x="598" y="78" text-anchor="middle" fill="#E5855E" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700">INGEST // ETL</text>
+
+    <rect x="782" y="64" width="96" height="20" rx="4" fill="#111620" stroke="#222B3C"/>
+    <text x="830" y="78" text-anchor="middle" fill="#58B9F7" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700">VECTOR // RAG</text>
+
+    <rect x="768" y="306" width="110" height="20" rx="4" fill="#111620" stroke="#222B3C"/>
+    <text x="823" y="320" text-anchor="middle" fill="#67E2B8" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700">AGENT // INFER</text>
   </g>
 
-  <!-- Mission Statement -->
-  <text x="38" y="147" fill="#A4AEBE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">
-    Architecting fault-tolerant data pipelines, FastAPI backends,
+  <!-- Left Editorial Identity -->
+  <circle cx="52" cy="54" r="4" fill="#E5855E" class="pulse"/>
+  <text x="65" y="58" fill="#5E6B82" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="600" letter-spacing="1.4">NGUYEN TUAN KHANG  ·  @TUANKHN</text>
+
+  <text x="46" y="122" fill="#F4F2EC" font-family='Georgia, "Times New Roman", serif' font-size="44" font-weight="700" letter-spacing="-0.5">Data Engineering</text>
+  <text x="46" y="174" fill="url(#headlineGrad-dark)" font-family='Georgia, "Times New Roman", serif' font-size="44" font-style="italic" font-weight="700" letter-spacing="-0.5">&amp; AI Engineering.</text>
+
+  <line x1="46" y1="202" x2="466" y2="202" stroke="url(#ruleGrad-dark)" stroke-width="1.4"/>
+
+  <text x="46" y="234" fill="#9AA5B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="15">
+    Building resilient data pipelines, backend services,
   </text>
-  <text x="38" y="168" fill="#A4AEBE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">
-    and self-verifying LLM agent systems in Python &amp; TypeScript.
+  <text x="46" y="258" fill="#9AA5B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="15">
+    and autonomous LLM systems from raw stream to inference.
   </text>
 
-  <!-- Track Chips Row -->
-  <g transform="translate(38, 188)">
-    <rect x="0" y="0" width="128" height="26" rx="6" fill="#34221C" stroke="#DF8263" stroke-opacity="0.5"/>
-    <text x="64" y="17" text-anchor="middle" fill="#DF8263" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="700">ETL &amp; PIPELINES</text>
+  <!-- Minimalist Dual Discipline Pills -->
+  <g transform="translate(46, 286)">
+    <rect x="0" y="0" width="212" height="28" rx="6" fill="#2B1C18" stroke="#E5855E" stroke-opacity="0.5"/>
+    <text x="106" y="18" text-anchor="middle" fill="#E5855E" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="700">PYTHON · SQL · FASTAPI · ETL</text>
 
-    <rect x="138" y="0" width="134" height="26" rx="6" fill="#192840" stroke="#63A4FF" stroke-opacity="0.5"/>
-    <text x="205" y="17" text-anchor="middle" fill="#63A4FF" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="700">APPLIED ML / DSAI</text>
-
-    <rect x="282" y="0" width="150" height="26" rx="6" fill="#153226" stroke="#56D39A" stroke-opacity="0.5"/>
-    <text x="357" y="17" text-anchor="middle" fill="#56D39A" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="11" font-weight="700">LLM AGENTS &amp; EVALS</text>
+    <rect x="224" y="0" width="214" height="28" rx="6" fill="#132638" stroke="#58B9F7" stroke-opacity="0.5"/>
+    <text x="331" y="18" text-anchor="middle" fill="#58B9F7" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="700">LLM AGENTS · RAG · PYTORCH</text>
   </g>
 
-  <!-- Bottom Left KPI Strip (3 Real Verified Cards) -->
-  <g transform="translate(38, 236)">
-    <rect x="0" y="0" width="136" height="66" rx="10" fill="#141923" stroke="#2A3346"/>
-    <text x="14" y="25" fill="#F3F4F6" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="22" font-weight="700">254</text>
-    <text x="14" y="42" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="600">PUBLIC REPOS</text>
-    <text x="14" y="56" fill="#DF8263" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">ACTIVE SHIP LOG</text>
-
-    <rect x="148" y="0" width="136" height="66" rx="10" fill="#141923" stroke="#2A3346"/>
-    <text x="162" y="25" fill="#F3F4F6" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="22" font-weight="700">136+</text>
-    <text x="162" y="42" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="600">PYTHON MODULES</text>
-    <text x="162" y="56" fill="#63A4FF" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">DSA · API · DATA</text>
-
-    <rect x="296" y="0" width="136" height="66" rx="10" fill="#141923" stroke="#2A3346"/>
-    <text x="310" y="25" fill="#F3F4F6" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="22" font-weight="700">2-PASS</text>
-    <text x="310" y="42" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="600">AI VERIFICATION</text>
-    <text x="310" y="56" fill="#56D39A" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">TRACE + AUDIT</text>
-  </g>
-
-  <!-- Right Column: Live Data-to-AI Telemetry DAG Console -->
-  <g transform="translate(504, 66)">
-    <rect x="0" y="0" width="388" height="236" rx="12" fill="#141923" stroke="#3B4761"/>
-    <!-- Console Header -->
-    <rect x="0" y="0" width="388" height="30" rx="12" fill="#1A202D"/>
-    <rect x="0" y="18" width="388" height="12" fill="#1A202D"/>
-    <line x1="0" y1="30" x2="388" y2="30" stroke="#2A3346"/>
-    <circle cx="16" cy="15" r="4" fill="#DF8263"/>
-    <circle cx="30" cy="15" r="4" fill="#F0B95B"/>
-    <circle cx="44" cy="15" r="4" fill="#56D39A"/>
-    <text x="64" y="19" fill="#A4AEBE" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" font-weight="600">STREAM // DATA -&gt; EMBED -&gt; AGENT</text>
-
-    <!-- DAG Paths (01 -> 02 -> 03 -> 04 closed telemetry loop) -->
-    <path d="M 146 74 C 170 74, 184 74, 208 74" stroke="#3B4761" stroke-width="1.6" fill="none"/>
-    <path d="M 340 74 C 368 74, 368 128, 340 128" stroke="#3B4761" stroke-width="1.6" fill="none"/>
-    <path d="M 208 128 C 184 128, 170 128, 146 128" stroke="#3B4761" stroke-width="1.6" fill="none"/>
-    <path d="M 146 74 C 170 74, 184 74, 208 74" stroke="#DF8263" stroke-opacity="0.55" stroke-width="1.5" class="dash-flow" fill="none"/>
-    <path d="M 340 74 C 368 74, 368 128, 340 128" stroke="#63A4FF" stroke-opacity="0.55" stroke-width="1.5" class="dash-flow" fill="none"/>
-    <path d="M 208 128 C 184 128, 170 128, 146 128" stroke="#56D39A" stroke-opacity="0.55" stroke-width="1.5" class="dash-flow" fill="none"/>
-
-    <!-- Animated Signal Packets (opacity=0 at rest avoids static (0,0) dot; fades smoothly along path in browsers) -->
-    <circle r="3.2" fill="#DF8263" opacity="0">
-      <animateMotion dur="2.2s" begin="-0.5s" repeatCount="indefinite" path="M 146 74 C 170 74, 184 74, 208 74"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.2s" begin="-0.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="3.2" fill="#63A4FF" opacity="0">
-      <animateMotion dur="2.2s" begin="-1.1s" repeatCount="indefinite" path="M 340 74 C 368 74, 368 128, 340 128"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.2s" begin="-1.1s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="3.2" fill="#56D39A" opacity="0">
-      <animateMotion dur="2.2s" begin="-1.6s" repeatCount="indefinite" path="M 208 128 C 184 128, 170 128, 146 128"/>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.2s" begin="-1.6s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- Node 01: INGEST -->
-    <rect x="18" y="52" width="128" height="44" rx="8" fill="#1A202D" stroke="#DF8263" stroke-opacity="0.78"/>
-    <circle cx="146" cy="74" r="2.6" fill="#DF8263"/>
-    <text x="29" y="70" fill="#DF8263" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10" font-weight="700">01 · INGEST</text>
-    <text x="29" y="86" fill="#A4AEBE" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">SQL · API · Raw</text>
-
-    <!-- Node 02: TRANSFORM -->
-    <rect x="208" y="52" width="132" height="44" rx="8" fill="#1A202D" stroke="#63A4FF" stroke-opacity="0.78"/>
-    <circle cx="208" cy="74" r="2.6" fill="#63A4FF"/>
-    <circle cx="340" cy="74" r="2.6" fill="#63A4FF"/>
-    <text x="219" y="70" fill="#63A4FF" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10" font-weight="700">02 · TRANSFORM</text>
-    <text x="219" y="86" fill="#A4AEBE" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">ETL · Features</text>
-
-    <!-- Node 03: REASON -->
-    <rect x="208" y="106" width="132" height="44" rx="8" fill="#1A202D" stroke="#63A4FF" stroke-opacity="0.78"/>
-    <circle cx="340" cy="128" r="2.6" fill="#63A4FF"/>
-    <circle cx="208" cy="128" r="2.6" fill="#63A4FF"/>
-    <text x="219" y="124" fill="#63A4FF" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10" font-weight="700">03 · REASON</text>
-    <text x="219" y="140" fill="#A4AEBE" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">Gemini · Groq</text>
-
-    <!-- Node 04: EVALUATE -->
-    <rect x="18" y="106" width="128" height="44" rx="8" fill="#1A202D" stroke="#56D39A" stroke-opacity="0.78"/>
-    <circle cx="146" cy="128" r="2.6" fill="#56D39A"/>
-    <text x="29" y="124" fill="#56D39A" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10" font-weight="700">04 · EVALUATE</text>
-    <text x="29" y="140" fill="#A4AEBE" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">2-Pass Audit</text>
-
-    <!-- Throughput / Eval Convergence Mini-Chart -->
-    <rect x="18" y="164" width="352" height="56" rx="8" fill="#0D1017" stroke="#2A3346"/>
-    <text x="28" y="180" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5">EVAL PRECISION / HEDGED FAILOVER</text>
-    <text x="358" y="180" text-anchor="end" fill="#56D39A" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="9.5" font-weight="700">LATENCY &lt; 5s GUARD</text>
-    <path d="M 28 212 C 66 210, 92 199, 130 202 C 168 205, 198 190, 236 192 C 274 194, 308 184, 356 184 L 356 214 L 28 214 Z" fill="url(#curveFill-dark)"/>
-    <path d="M 28 212 C 66 210, 92 199, 130 202 C 168 205, 198 190, 236 192 C 274 194, 308 184, 356 184" stroke="#56D39A" stroke-width="1.8" fill="none"/>
-    <circle cx="356" cy="184" r="3" fill="#56D39A" class="pulse"/>
-  </g>
-
-  <!-- Bottom Status Footnote -->
-  <text x="38" y="328" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10">BUILD TARGETS: DATA PIPELINES · MACHINE LEARNING · MULTI-AGENT LLM TOOLS</text>
-  <text x="890" y="328" text-anchor="end" fill="#6E788C" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10">SYNCED 2026-12-03</text>
+  <!-- Minimalist Coordinate Signature -->
+  <text x="46" y="356" fill="#5E6B82" font-family='ui-monospace, "SF Mono", Menlo, Consolas, monospace' font-size="10.5" letter-spacing="0.8">HO CHI MINH CITY, VIETNAM  //  10.82°N  106.63°E</text>
 </svg>
